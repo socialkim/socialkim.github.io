@@ -1,5 +1,37 @@
 [
  {
+  "id": "onepage",
+  "url": "https://onepage-zeta-azure.vercel.app",
+  "repo": "socialkim/onepage",
+  "section": "new",
+  "sector": "",
+  "org": "",
+  "audience": "",
+  "title": "프로젝트를 한 장으로 말하기",
+  "summary": "한 장으로 말하기 — 프로젝트를 여덟 칸으로 정리하면 포스터와 AI 프롬프트가 만들어지는 실습도구",
+  "date": "2026-12-02",
+  "tools": [],
+  "topics": [],
+  "status": "auto",
+  "page_title": "한 장으로 말하기 — 프로젝트 한 장 정리 도구"
+ },
+ {
+  "id": "vids",
+  "url": "https://socialkim.github.io/vids/",
+  "repo": "socialkim/vids",
+  "section": "new",
+  "sector": "",
+  "org": "",
+  "audience": "",
+  "title": "상상 번역기",
+  "summary": "상상 번역기: 내 상상을 영상 AI 프롬프트(15초 3편)로 바꿔 주는 도구",
+  "date": "2026-12-01",
+  "tools": [],
+  "topics": [],
+  "status": "auto",
+  "page_title": "상상 번역기 · 내 상상을 영상 프롬프트로"
+ },
+ {
   "id": "gne",
   "url": "https://socialkim.github.io/gne/",
   "repo": "socialkim/gne",

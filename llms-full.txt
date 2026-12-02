@@ -1,5 +1,17 @@
 # 김덕진 · 전체 자료 상세
 
+## 프로젝트를 한 장으로 말하기
+- 상세: https://socialkim.github.io/p/onepage/
+- 원본: https://onepage-zeta-azure.vercel.app
+- IT커뮤니케이션연구소 김덕진 소장이 2026년 12월 2일 GitHub에 공개한 페이지입니다. 분류와 설명은 곧 정리됩니다.
+- 한 장으로 말하기 — 프로젝트를 여덟 칸으로 정리하면 포스터와 AI 프롬프트가 만들어지는 실습도구
+
+## 상상 번역기
+- 상세: https://socialkim.github.io/p/vids/
+- 원본: https://socialkim.github.io/vids/
+- IT커뮤니케이션연구소 김덕진 소장이 2026년 12월 1일 GitHub에 공개한 페이지입니다. 분류와 설명은 곧 정리됩니다.
+- 상상 번역기: 내 상상을 영상 AI 프롬프트(15초 3편)로 바꿔 주는 도구
+
 ## AI가 동료가 되는 시대
 - 상세: https://socialkim.github.io/p/gne/
 - 원본: https://socialkim.github.io/gne/
