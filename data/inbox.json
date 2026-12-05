@@ -1,5 +1,21 @@
 [
  {
+  "id": "gwangjin",
+  "url": "https://socialkim.github.io/gwangjin/",
+  "repo": "socialkim/gwangjin",
+  "section": "new",
+  "sector": "",
+  "org": "",
+  "audience": "",
+  "title": "수료를 축하드립니다. 이제 내 폰에서 해 볼 차례",
+  "summary": "세종사이버대 x 광진구청 AI 교육 수료식 특강(2026.12.05) 복습 페이지",
+  "date": "2026-12-04",
+  "tools": [],
+  "topics": [],
+  "status": "auto",
+  "page_title": "AI 복습 페이지 · 세종사이버대 × 광진구청 수료식 특강"
+ },
+ {
   "id": "onepage",
   "url": "https://onepage-zeta-azure.vercel.app",
   "repo": "socialkim/onepage",

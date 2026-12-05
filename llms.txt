@@ -113,6 +113,7 @@
 - [보프의 리듬 원정대](https://socialkim.github.io/p/suchan-rhythm-quest/): 초등학생 아들이 상상한 리듬 배틀을 실제로 플레이할 수 있게 만든 브라우저 음악 게임입니다. 다섯 라이벌에게 쉬움부터 어려움까지 도전할 수 있고, 키보드와 터치로 즐깁니다. 아이의 한마디에서 하루 만에 게임이 되기까지의 제작 기록과 이어집니다.
 
 ## 정리 전 자료
+- [수료를 축하드립니다. 이제 내 폰에서 해 볼 차례](https://socialkim.github.io/gwangjin/): 2026-12-04
 - [프로젝트를 한 장으로 말하기](https://onepage-zeta-azure.vercel.app): 2026-12-02
 - [상상 번역기](https://socialkim.github.io/vids/): 2026-12-01
 - [AI가 동료가 되는 시대](https://socialkim.github.io/gne/): 2026-11-25
