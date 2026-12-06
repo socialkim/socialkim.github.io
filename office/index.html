@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>캬캬님의 비서실 미니홈피★ · 김덕진 소장</title>
+<meta name="description" content="김덕진 소장님 전속 비서실 미니홈피 — 일정·루틴, 방송·강의, 결재·메모를 한 화면에서.">
+<meta name="theme-color" content="#96b3a0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="소장 비서실">
+<meta property="og:title" content="캬캬님의 비서실 미니홈피★">
+<meta property="og:description" content="김덕진 소장님 전속 비서실 — 오늘도 열일중.">
+<meta property="og:image" content="./assets/icon-512.png">
+<meta property="og:type" content="website">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div class="frame">
+
+  <header class="home-head">
+    <div class="counter" id="counter" title="이 브라우저에서 센 방문 수">
+      <span>TODAY <b id="todayCount">1</b></span>
+      <span class="bar">|</span>
+      <span>TOTAL <b id="totalCount">1130</b></span>
+    </div>
+    <h1>캬캬님의 비서실 미니홈피<span class="star">★</span></h1>
+    <p class="sub"><span class="dot"></span>김덕진 소장님 전속 · 5개 파트 가동 중</p>
+    <div class="badges">
+      <span class="badge">🎄 겨울·연말</span>
+      <span class="badge" id="timeBadge">🌙 야간</span>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="미니홈피 메뉴">
+    <button class="tab" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">🏠 홈</button>
+    <button class="tab" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" data-tab="plan">📅 일정/루틴</button>
+    <button class="tab" role="tab" id="tab-show" aria-controls="panel-show" aria-selected="false" data-tab="show">🎙️ 방송/강의</button>
+    <button class="tab" role="tab" id="tab-paper" aria-controls="panel-paper" aria-selected="false" data-tab="paper">📋 결재/메모</button>
+  </nav>
+
+  <!-- 🏠 홈 -->
+  <section class="panel active" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+    <div class="today-bar" id="todayBar" role="button" tabindex="0" aria-label="오늘 상태 바꾸기 (열일중·회의중·출장중·휴식중)">
+      <span class="today-label">TODAY IS..</span>
+      <span class="today-state" id="todayState">🌿 열일중</span>
+    </div>
+
+    <div class="room-card">
+      <p class="bubble">몽글몽글 연말 크리스마스 비서실! 🎄❄️</p>
+      <img class="room-img" src="./assets/minihompy_room.png" alt="크리스마스 장식이 된 따뜻한 비서실 — 산타모자를 쓴 캬캬님이 책상에서 일하고 있어요" width="1000" height="1000">
+      <div class="room-bar">
+        <span>[비서] 캬캬님 (ㅋ)</span>
+        <span id="shiftLabel">🌙 야간 근무중</span>
+      </div>
+    </div>
+
+    <div class="intro">
+      <p>김덕진 소장님 전속 비서실이에요!</p>
+      <p>TV조선 예능 초안 173건 정리하고, 세사대·CES·주간 일정까지 챙기고 있어요.</p>
+      <p class="intro-dim">궁금한 건 캬캬님께, 결정할 건 회의실에 모아 뒀어요.</p>
+    </div>
+
+    <hr class="dash">
+
+    <section class="card timer-card">
+      <div class="card-title">💿 집중 타이머 BGM</div>
+      <div class="timer-row">
+        <div class="timer-time" id="timerTime">25:00</div>
+        <div class="timer-btns">
+          <button class="btn primary" id="timerStart" type="button">▶ 시작</button>
+          <button class="btn" id="timerReset" type="button">■ 정지·리셋</button>
+        </div>
+      </div>
+      <div class="timer-foot">
+        <span id="timerHint">25분 집중하고 5분 쉬어요</span>
+        <button class="btn tiny" id="bgmBtn" type="button" aria-pressed="false">🔕 BGM OFF</button>
+      </div>
+    </section>
+
+    <button class="chat-card" id="chatCard" type="button">
+      <span class="chat-icon" aria-hidden="true">💬</span>
+      <span class="chat-text">
+        <strong>캬캬님이랑 채팅하기</strong>
+        <span>궁금한 거 바로 물어보기 →</span>
+      </span>
+    </button>
+
+    <div class="quick">
+      <label class="quick-label" for="quickSelect">★ 바로가기 파도타기</label>
+      <div class="select-wrap">
+        <select id="quickSelect">
+          <option value="">— 이동할 사이트를 골라 주세요 —</option>
+          <option value="https://socialkim.github.io/">AI 강의 자료실 (socialkim.github.io)</option>
+          <option value="https://socialkim.github.io/gwangjin/">세사대×광진구 특강 (gwangjin)</option>
+          <option value="https://socialkim.github.io/vids/">상상 번역기 (vids)</option>
+          <option value="https://github.com/socialkim/onepage">한 장으로 말하기 (onepage · 저장소)</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📅 일정/루틴 -->
+  <section class="panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan" hidden>
+    <div class="panel-head">
+      <h2>📅 이번 주 일정</h2>
+      <p>지정 4대 캘린더 기준이에요. 12/6 밤에 다시 조회해 정리했어요.</p>
+    </div>
+    <div class="week" id="weekList"></div>
+
+    <div class="section-label"><span>다음 주 미리보기</span></div>
+    <div class="week" id="nextList"></div>
+
+    <div class="section-label"><span>정기 루틴</span><span class="count" id="routineCount"></span></div>
+    <div class="stack" id="routineList"></div>
+
+    <p class="note-line">※ 일정은 바뀔 수 있어요. 아침 브리핑에서 그날 기준으로 다시 확인해요.</p>
+  </section>
+
+  <!-- 🎙️ 방송/강의 -->
+  <section class="panel" id="panel-show" role="tabpanel" aria-labelledby="tab-show" hidden>
+    <div class="panel-head">
+      <h2>🎙️ 방송·콘텐츠·강의</h2>
+      <p>이번 주 촬영·생방과 콘텐츠, 강의 준비 상황이에요.</p>
+    </div>
+
+    <div class="section-label"><span>방송</span></div>
+    <div class="stack" id="broadcastList"></div>
+
+    <div class="section-label"><span>콘텐츠</span></div>
+    <div class="stack" id="contentList"></div>
+
+    <div class="section-label"><span>강의 · 학사</span></div>
+    <div class="stack" id="lectureList"></div>
+  </section>
+
+  <!-- 📋 결재/메모 -->
+  <section class="panel" id="panel-paper" role="tabpanel" aria-labelledby="tab-paper" hidden>
+    <div class="panel-head">
+      <h2>📋 결재 · 확인할 안건</h2>
+      <p>확인한 건 체크하고, 안건별로 메모를 남겨 두세요. 이 브라우저에 저장돼요.</p>
+    </div>
+    <div class="stat-row" id="approvalStats"></div>
+    <div class="stack" id="approvalList"></div>
+
+    <div class="section-label"><span>미니 메모장</span><span class="count" id="memoTotal"></span></div>
+    <div class="card memo-editor">
+      <textarea id="memoInput" rows="3" maxlength="500" placeholder="지금 적어 둘 일을 입력하세요. 예) 12/8 조찬 자료 출력"></textarea>
+      <div class="memo-actions">
+        <span class="memo-count" id="memoCount">0 / 500</span>
+        <button class="btn primary" id="memoSave" type="button">메모 저장</button>
+      </div>
+    </div>
+    <div class="stack memos" id="memoList"></div>
+  </section>
+
+  <footer class="foot">
+    <p>김덕진 소장님 전용 · 캬캬님 본부 <span class="star">★</span></p>
+    <p class="foot-sub">공개 페이지예요. 연락처·계좌·금액 같은 민감 정보는 담지 않았어요.</p>
+    <p class="foot-sub">최종 정리 2026.12.06 · 오늘도 수고 많으셨어요 ☕</p>
+  </footer>
+</div>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden></div>
+<div class="modal" id="chatModal" role="dialog" aria-modal="true" aria-labelledby="chatTitle" hidden>
+  <div class="modal-head">
+    <h2 id="chatTitle">💬 캬캬님이랑 채팅하기</h2>
+    <button class="modal-close" id="chatClose" type="button" aria-label="닫기">✕</button>
+  </div>
+  <p class="modal-desc">피클 앱 대화창에 그대로 붙여넣으면 돼요. 문구를 눌러 복사하세요.</p>
+  <div class="phrase-list" id="phraseList"></div>
+  <p class="modal-note">음성으로 말해도 되고, 급하면 캬캬님이 전화를 걸어 드려요.</p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="./data.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
