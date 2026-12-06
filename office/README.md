@@ -36,3 +36,17 @@
 이 저장소는 공개 페이지입니다. 전화번호, 이메일 원문, 계좌번호, 계약 금액·단가,
 타인의 민감한 개인정보는 넣지 않습니다. 일정은 업무 제목과 상태 요약 수준으로만
 기록합니다.
+
+## 수정하는 방법
+
+1. `data.js`의 일정·안건·루틴을 고칩니다(공개 페이지이므로 민감 정보 금지).
+2. `index.html`의 `styles.css?v=`, `data.js?v=`, `app.js?v=` 숫자를 하나 올립니다.
+3. `sw.js`의 `CACHE = 'kkmini-vN'` 숫자도 함께 올립니다.
+4. 이 폴더 내용을 `socialkim/socialkim.github.io` 저장소의 `office/` 폴더로 올리면
+   1분 안에 https://socialkim.github.io/office/ 에 반영됩니다.
+
+```bash
+git clone --depth 1 https://github.com/socialkim/socialkim.github.io.git site-deploy
+cp -r office-webapp/* site-deploy/office/
+cd site-deploy && git add office && git commit -m "office: update" && git push
+```
