@@ -1,5 +1,5 @@
 /* 캬캬님의 비서실 미니홈피 — service worker */
-const CACHE = 'kkmini-v3';
+const CACHE = 'kkmini-v4';
 const ASSETS = [
   './',
   './index.html',
