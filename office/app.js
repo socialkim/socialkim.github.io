@@ -208,12 +208,11 @@
       card.dataset.id = a.id;
 
       var head = el('div', 'task-head');
-      var left = el('div');
-      left.style.flex = '1';
-      left.appendChild(el('div', 'task-title', a.title));
-      left.appendChild(el('div', 'task-due', '마감 ' + a.due));
-      head.appendChild(left);
-      var t = tagEl(a.tag); if (t) head.appendChild(t);
+      head.appendChild(el('div', 'task-title', a.title));
+      var meta = el('div', 'task-meta');
+      var t = tagEl(a.tag); if (t) meta.appendChild(t);
+      meta.appendChild(el('span', 'task-due', '⏳ ' + a.due));
+      head.appendChild(meta);
       card.appendChild(head);
 
       var check = el('label', 'check');
